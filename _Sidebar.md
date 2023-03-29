@@ -1,2 +1,2 @@
 Home
-   - [Post home](https://github.com/ez-git/news_portal.wiki.git)
+   - [Post home](https://github.com/ez-git/news_portal/wiki/post-home)
